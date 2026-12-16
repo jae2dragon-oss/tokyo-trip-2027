@@ -1,2 +1,1 @@
-스킨 업데이트
-index.html 교체 및 chiikawa-hero.webp, chiikawa-border.webp 추가. 기존 maps.js(최신 maps(1).js), cloud.js, config.js, firestore.rules 유지. 설정에서 기본 / 치이카와 기본 선택. 초기값 기본, 기기별 저장. 기존 여행 데이터 유지. 배포 전 백업 권장.
+기존 치이카와 스킨 업데이트 ZIP 기준. index.html 및 webp 6개를 GitHub 저장소 루트에 업로드하세요. config.js, cloud.js, maps.js, firestore.rules는 유지하세요. 설정에서 네 가지 스킨 선택. 기존 데이터 백업 권장. 실제 브라우저 및 Firebase 연동 미검증. 제공 이미지 그대로 사용한 테마이며 시안과 배치 차이가 있습니다.
