@@ -1,1 +1,1 @@
-기존 치이카와 스킨 업데이트 ZIP 기준. index.html 및 webp 6개를 GitHub 저장소 루트에 업로드하세요. config.js, cloud.js, maps.js, firestore.rules는 유지하세요. 설정에서 네 가지 스킨 선택. 기존 데이터 백업 권장. 실제 브라우저 및 Firebase 연동 미검증. 제공 이미지 그대로 사용한 테마이며 시안과 배치 차이가 있습니다.
+index.html 및 walk.webp 이미지 3개를 기존 저장소 루트에 업로드하세요. 기존 테마 이미지와 config.js, cloud.js, maps.js는 유지하세요. 설정에서 애니메이션을 켜거나 끌 수 있습니다. 기존 일정은 백업 후 업데이트하세요.
