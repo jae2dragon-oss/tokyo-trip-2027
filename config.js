@@ -2,7 +2,7 @@
 
 export const googleMapsKey = 'AIzaSyDheXcinrag8KZYjDsArzTCiPGfIcbXugw'; // 기존 HTTP referrer 제한이 적용된 Maps API 키
 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyDMFoio-n8Dd-zgCOlzrH9hhcjqiZGGXcg",
   authDomain: "tokyo-trip-2027-ab2c3.firebaseapp.com",
   projectId: "tokyo-trip-2027-ab2c3",
